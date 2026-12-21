@@ -4,10 +4,10 @@
 
 | Version | Supported |
 | --- | --- |
-| 0.2.x | Yes |
-| < 0.2 (`mdctl`) | No |
+| 1.1.x | Yes |
+| < 1.1 | No |
 
-Only the latest minor release receives security fixes while the project is pre-1.0.
+Only the latest minor release receives security fixes.
 
 ## Reporting a vulnerability
 
